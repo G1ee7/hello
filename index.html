@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Приветствие</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f2937;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.25), transparent 28%),
+        radial-gradient(circle at 80% 80%, rgba(34, 197, 94, 0.18), transparent 30%),
+        linear-gradient(135deg, #f8fafc 0%, #e5edf7 100%);
+      padding: 24px;
+    }
+
+    main {
+      width: min(100%, 720px);
+      padding: 56px 40px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      border-radius: 8px;
+      box-shadow: 0 24px 70px rgba(15, 23, 42, 0.12);
+    }
+
+    .label {
+      margin: 0 0 18px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #2563eb;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(30px, 6vw, 54px);
+      line-height: 1.12;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .line {
+      width: 80px;
+      height: 4px;
+      margin: 30px auto 0;
+      border-radius: 999px;
+      background: #22c55e;
+    }
+
+    @media (max-width: 520px) {
+      main {
+        padding: 42px 24px;
+      }
+
+      .label {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="label">Pllato practical task</p>
+    <h1>Привет, Ернар и Платон, меня зовут Ансар</h1>
+    <div class="line" aria-hidden="true"></div>
+  </main>
+</body>
+</html>
